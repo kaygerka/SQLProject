@@ -1,6 +1,7 @@
 #PYTHON PORTION - sends data at http://127.0.0.1:4667/
 #FLASK - web framework in python
 #SQLALCHEMY - database tool kit and object relation mapper
+#
 from flask import Flask                     
 from flask_sqlalchemy import SQLAlchemy
 from flask_cors import CORS #Cross-origin Resource sharing
